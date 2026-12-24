@@ -6,3 +6,8 @@ NHL   https://github.com/nightlydata-official/nhl-analytics-open-data   Puck Nig
 
 Changes: only the start time, the two teams and some networks are kept.
 Leagues and teams are named only to identify their games. This project is not related to them.
+
+UFC and boxing   fights.csv is our own list. Wikipedia completes it: "List of UFC events", the pages of its events and
+                 "Category: boxing matches", CC BY-SA 4.0, https://en.wikipedia.org
+Pictures         Only their address is kept. They stay in Wikimedia Commons, each with the author and license written beside it.
+                 A free license of a photo is not a permission of the person in it.

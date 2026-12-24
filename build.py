@@ -3,6 +3,8 @@ A file is replaced only when the new one passes every check, so a broken source 
 import csv, datetime as dt, io, json, os, re, sys, urllib.request
 from zoneinfo import ZoneInfo
 
+import fights
+
 RAW = "https://raw.githubusercontent.com/"
 SOURCES = {
     "nba": RAW + "ismayc/nba-schedule/main/src/data/schedule.js",
@@ -112,6 +114,21 @@ def main():
         except Exception as problem:  # the last good file stays
             failed.append(league)
             print(league, "kept as it was:", problem)
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "calendars", "fights.txt")
+    try:
+        lines = fights.collect(now.date(), "--offline" not in sys.argv)
+        old = lines_of(open(path, encoding="utf-8").read()) if os.path.exists(path) else []
+        # Wikipedia may be out for a while: pictures already found are not lost for that.
+        if sum("upload.wikimedia.org" in l for l in lines) < sum("upload.wikimedia.org" in l for l in old) // 2:
+            print("fights kept as it was: too few pictures")
+        elif lines != old:
+            with open(path, "w", encoding="utf-8", newline="\n") as out:
+                out.write(f"#nexora 1 fights {len(lines)} {minutes(now)}\n" + "\n".join(lines) + "\n")
+            print("fights updated", len(lines))
+        else:
+            print("fights unchanged", len(lines))
+    except Exception as problem:
+        print("fights kept as it was:", problem)
     sys.exit(1 if len(failed) == len(SOURCES) else 0)
 
 
