@@ -119,7 +119,7 @@ def main():
         lines = fights.collect(now.date(), "--offline" not in sys.argv)
         old = lines_of(open(path, encoding="utf-8").read()) if os.path.exists(path) else []
         # Wikipedia may be out for a while: pictures already found are not lost for that.
-        if sum("upload.wikimedia.org" in l for l in lines) < sum("upload.wikimedia.org" in l for l in old) // 2:
+        if sum(".wikimedia.org/" in l for l in lines) < sum(".wikimedia.org/" in l for l in old) // 2:
             print("fights kept as it was: too few pictures")
         elif lines != old:
             with open(path, "w", encoding="utf-8", newline="\n") as out:

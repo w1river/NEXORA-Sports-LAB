@@ -170,7 +170,7 @@ def portrait(name, kind, memory={}):
             author = clean(re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")))[:60]
             license_ = clean(meta.get("LicenseShortName", {}).get("value", ""))
             url = p["thumbnail"]["source"]
-            if license_ and url.startswith("https://upload.wikimedia.org/") and "|" not in url:
+            if license_ and re.match(r"https://(?:upload|thumb)\.wikimedia\.org/", url) and "|" not in url:
                 memory[name] = [url, f"{author or 'Wikimedia Commons'}, {license_}"]
                 break
     return memory[name]
