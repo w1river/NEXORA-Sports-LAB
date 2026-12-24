@@ -1,7 +1,9 @@
-#nexora 1 fights 19 29968789
+#nexora 1 fights 24 29968794
 2027-01-09|boxing|WBA and WBO titles|Amanda Serrano|Skye Falzon|San Juan||||
 2027-01-11|boxing|Unified title|Shokichi Iwata|Rene Santiago|Tokyo||||
 2027-01-16|ufc|UFC Fight Night|Yair Rodriguez|Steve Garcia|Dallas||||
+2027-01-23|boxing|Boxing|Angryginge|Gymskin|||||
+2027-01-23|boxing|Boxing|Harlem Eubank|Greg Outlaw|||||
 2027-01-23|boxing|WBO title|Jacob Bank|Zhanibek Alimkhanuly|Horsens||||
 2027-01-23|boxing|Welterweight|Arnold Barboza Jr.|Oscar Duarte|Anaheim||||
 2027-01-23|ufc|UFC Fight Night|Sean Brady|Gabriel Bonfim|Las Vegas||||
@@ -10,11 +12,14 @@
 2027-02-06|boxing|Heavyweight|Moses Itauma|Arslanbek Makhmudov|London||||
 2027-02-06|boxing|WBC welterweight title|Ryan Garcia|Teofimo Lopez|Las Vegas||||
 2027-02-06|ufc|UFC Fight Night|Quillan Salkilld|Benoit Saint Denis|Sydney||||
-2027-02-13|ufc|UFC Fight Night|Joe Pyfer|Bo Nickal|Cleveland||||
+2027-02-13|ufc|UFC Fight Night|Joe Pyfer|Bo Nickal|Cleveland|https://upload.wikimedia.org/wikipedia/commons/7/7e/JoePyfer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled||Checkin' Ringside, CC BY 4.0|
 2027-02-14|boxing|WBC interim title|Junto Nakatani|Ramon Cardenas|Tokyo||||
 2027-02-20|ufc|UFC 337|Sean Strickland|Nassourdine Imavov|Orlando||||
 2027-02-21|boxing|Unified lightweight title|Caroline Dubois|Stephanie Han|Texas||||
 2027-02-27|boxing|Unified title|Jaron Ennis|Josh Kelly|Atlanta||||
-2027-02-27|ufc|UFC Fight Night|||Las Vegas||||
+2027-02-27|ufc|UFC Fight Night|Rafael Fiziev|Esteban Ribovics|Las Vegas||||
+2027-03-06|ufc|UFC Fight Night 301|||Las Vegas||||
 2027-03-09|boxing|Undisputed title|Naoya Inoue|Bruce Carrington|Tokyo||||
+2027-03-13|ufc|UFC 338|||Anaheim||||
 2027-03-20|ufc|UFC Fight Night|||London||||
+2027-03-28|ufc|UFC Fight Night 303|||Nagoya||||
