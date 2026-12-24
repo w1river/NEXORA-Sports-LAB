@@ -1,0 +1,8 @@
+These files are reduced lists of start times, teams and networks. The data come from:
+
+NBA   https://github.com/ismayc/nba-schedule                       MIT License, Copyright (c) 2026 Chester Ismay
+NFL   https://github.com/nflverse/nflverse-data                    CC BY 4.0
+NHL   https://github.com/nightlydata-official/nhl-analytics-open-data   Puck Nightly, CC BY 4.0, https://pucknightly.com/data-license
+
+Changes: only the start time, the two teams and some networks are kept.
+Leagues and teams are named only to identify their games. This project is not related to them.
