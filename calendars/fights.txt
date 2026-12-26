@@ -1,4 +1,4 @@
-#nexora 1 fights 24 29968809
+#nexora 1 fights 24 29971308
 2027-01-09|boxing|WBA and WBO titles|Amanda Serrano|Skye Falzon|San Juan|https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Amanda_Serrano_Photoshoot_%28crop%29.jpg/330px-Amanda_Serrano_Photoshoot_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail||Prcarolina, CC BY-SA 4.0|
 2027-01-11|boxing|Unified title|Shokichi Iwata|Rene Santiago|Tokyo||||
 2027-01-16|ufc|UFC Fight Night|Yair Rodriguez|Steve Garcia|Dallas|https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Carrera_con_Yair_%22Pantera%22_Rodr%C3%ADguez_-i---i-_%2830657689682%29_cropped.jpg/330px-Carrera_con_Yair_%22Pantera%22_Rodr%C3%ADguez_-i---i-_%2830657689682%29_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail|https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/UFC_Freedom_250_press_conference_at_the_Lincoln_Memorial_in_Washington%2C_D.C.%2C_Friday%2C_June_12%2C_2026_-_10%28cropped%29.jpg/330px-UFC_Freedom_250_press_conference_at_the_Lincoln_Memorial_in_Washington%2C_D.C.%2C_Friday%2C_June_12%2C_2026_-_10%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail|File:Carrera con Yair "Pantera" Rodríguez -i---i- .jpg: PLEA, CC0|The White House, Public domain
@@ -18,7 +18,7 @@
 2027-02-21|boxing|Unified lightweight title|Caroline Dubois|Stephanie Han|Texas|https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Caroline_Dubois_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Girls%27_lightweight_Victory_Ceremony.jpg/330px-Caroline_Dubois_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Girls%27_lightweight_Victory_Ceremony.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail||Marcus Cyron, CC BY-SA 3.0|
 2027-02-27|boxing|Unified title|Jaron Ennis|Josh Kelly|Atlanta|https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Jaron_Ennis_2026.png/330px-Jaron_Ennis_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail||MILLION DOLLAZ WORTH OF GAME, CC BY 4.0|
 2027-02-27|ufc|UFC Fight Night|Rafael Fiziev|Esteban Ribovics|Las Vegas|https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Fiziev_2023.png/330px-Fiziev_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail||SPORTS UZ, CC BY 3.0|
-2027-03-06|ufc|UFC Fight Night 301|||Las Vegas||||
+2027-03-06|ufc|UFC Fight Night 301|Kai Kamaka III|Tom Pagliarulo|Las Vegas||||
 2027-03-09|boxing|Undisputed title|Naoya Inoue|Bruce Carrington|Tokyo|https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Naoya_Inoue_20230302suports_03.jpg/330px-Naoya_Inoue_20230302suports_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail||内閣官房内閣広報室, CC BY 4.0|
 2027-03-13|ufc|UFC 338|||Anaheim||||
 2027-03-20|ufc|UFC Fight Night|||London||||
