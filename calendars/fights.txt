@@ -1,9 +1,7 @@
-#nexora 1 fights 24 29971308
+#nexora 1 fights 22 29979958
 2027-01-09|boxing|WBA and WBO titles|Amanda Serrano|Skye Falzon|San Juan|https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Amanda_Serrano_Photoshoot_%28crop%29.jpg/330px-Amanda_Serrano_Photoshoot_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail||Prcarolina, CC BY-SA 4.0|
 2027-01-11|boxing|Unified title|Shokichi Iwata|Rene Santiago|Tokyo||||
 2027-01-16|ufc|UFC Fight Night|Yair Rodriguez|Steve Garcia|Dallas|https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Carrera_con_Yair_%22Pantera%22_Rodr%C3%ADguez_-i---i-_%2830657689682%29_cropped.jpg/330px-Carrera_con_Yair_%22Pantera%22_Rodr%C3%ADguez_-i---i-_%2830657689682%29_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail|https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/UFC_Freedom_250_press_conference_at_the_Lincoln_Memorial_in_Washington%2C_D.C.%2C_Friday%2C_June_12%2C_2026_-_10%28cropped%29.jpg/330px-UFC_Freedom_250_press_conference_at_the_Lincoln_Memorial_in_Washington%2C_D.C.%2C_Friday%2C_June_12%2C_2026_-_10%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail|File:Carrera con Yair "Pantera" Rodríguez -i---i- .jpg: PLEA, CC0|The White House, Public domain
-2027-01-23|boxing|Boxing|Angryginge|Gymskin|||||
-2027-01-23|boxing|Boxing|Harlem Eubank|Greg Outlaw|||||
 2027-01-23|boxing|WBO title|Jacob Bank|Zhanibek Alimkhanuly|Horsens||||
 2027-01-23|boxing|Welterweight|Arnold Barboza Jr.|Oscar Duarte|Anaheim||||
 2027-01-23|ufc|UFC Fight Night|Sean Brady|Gabriel Bonfim|Las Vegas|https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/SeanBrady.jpg/330px-SeanBrady.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail|https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Gabriel_Bonfim_2025.jpg/330px-Gabriel_Bonfim_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail|WEIGHING IN, CC BY 3.0|Sexto Round, CC BY 3.0
